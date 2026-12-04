@@ -1,3 +1,5 @@
+/*https://www.schemecolor.com/calming.php farben für design*/
+
 div#login_bg_box {
     position: relative;
     place-items: center;
@@ -8,10 +10,12 @@ div#login_bg_box {
     height: 400px;
     border: 2px solid black;
     border-radius: 10px 10px 10px 10px;
+    background-color: #B9CBD9;
 }
 
 body {
-    background-color: rgb(237, 203, 150);
+    background-color: #D7E2E8;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 #title_text{
@@ -34,4 +38,19 @@ div#inner_login_box2 {
 
 #fieldset1{
     border: 0;
+}
+
+.button_login{
+    background-color: #D7E2E8;
+    border-radius: 20px 20px 20px 20px;
+    margin: 10px;
+    padding: 10px;
+    border: 1px solid black;
+    width: 120px;
+}
+#username{                              /*könnten hier lieber class machen wusste nur nicht wie*/
+    background-color: #D7E2E8;
+}
+#password{
+    background-color: #D7E2E8;    
 }
