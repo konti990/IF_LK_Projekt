@@ -1,0 +1,37 @@
+div#login_bg_box {
+    position: relative;
+    place-items: center;
+    text-align: center;
+    left: 40%;
+    top: 150px;
+    width: 20%;
+    height: 400px;
+    border: 2px solid black;
+    border-radius: 10px 10px 10px 10px;
+}
+
+body {
+    background-color: rgb(237, 203, 150);
+}
+
+#title_text{
+    position: absolute;
+    left: 40%;
+    top: 30px;
+    width: 20%;
+
+}
+
+
+div#inner_login_box{
+    margin: 60px;
+
+}
+div#inner_login_box2 {
+    margin: 60px;
+
+}
+
+#fieldset1{
+    border: 0;
+}
