@@ -1,59 +1,42 @@
 <!DOCTYPE html>
-<html>
+<html lang="de">
 
-    <link rel="Stylesheet" href="login.css" type="text/css">
-
+   
     <head>
-        <title>Login</title>
 
-       <center><h1 id="title_text">Willkommen zum Login</h1></center>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+    <title>Login</title>
+    <link rel="Stylesheet" href="login.css" type="text/css">
+    <meta charset="UTF-8">
 
     </head>
 
 
 
     <body>
+         <center><h1 id="title_text">Willkommen zum Login</h1></center>
+
 
         <div id="login_bg_box">
-
-            <fieldset id="fieldset1">
-
+            <form action="placeholder.php" method="post"> <!--hier placeholder haben noch nicht php -->
+            <fieldset id="fieldset1">        
 
                 <div id="inner_login_box">
-                    <label name="label1">Nutzername:</label>
-                    <input type="text" name="label1" id="Username"></input>
+                    <label for="username">Nutzername:</label>
+                    <input type="text" name="username" id="username"></input>   <!-- müssen hier glaube ich beim label for machen und eine id bei inptu und die müssen gleich sein  -->
                 </div>
 
                 <div id="inner_login_box2">              
-                    <label name="label2">Password:</label>
-                    <input type="password" name="label2" id="password"></input>
+                    <label for="password">Password:</label>
+                    <input type="password" name="password" id="password"></input> <!--name ist die anzeige die bei php eingeht sprich wenn wir sagen label 2 kommt lbael 2 wir machen deshalb benutzrnamen -->
                 </div>
 
                 <div id="login_button_ui">
-                    <label name="login_u_button"></label>
-                    <input type="submit" name="login_u_button" id="login_button">
+                    <button type="submit">Einloggen</button> <!-- brauchen bei buttons glaube ich kein label und auch keine id oder name -->
+                   <button type="reset">Zurücksetzen</button>
                 </div>
-
-
-
-
+                
             </fieldset>
-
+            </form>
         </div>
 
 
