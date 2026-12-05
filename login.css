@@ -1,5 +1,7 @@
 /*https://www.schemecolor.com/calming.php farben für design*/
-
+h1{
+    text-align: center;
+}
 div#login_bg_box {
     position: relative;
     place-items: center;

@@ -1,0 +1,56 @@
+h1{
+    text-align: center;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #D7E2E8;
+}
+nav ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2%;
+}
+
+nav ul a{
+    text-decoration: none;
+    color: black;
+}
+
+nav li{
+    text-align: center;
+    border: 1px solid black;
+    padding: 10px;
+    border-radius: 20px 20px 20px 20px;
+    width: 10%;
+}
+
+nav ul>:hover{
+    background-color: #80b6d3;
+}
+nav ul>:focus-within{                       /*hier ist ein komische border um die einträge */
+    background-color: #80b6d3;
+}
+
+#details{
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    gap: 8%;
+}
+.detail_class{
+    background-color: lightskyblue;
+    text-align: center;
+    border: 1px black solid;
+    width: 15%;
+    height: 150px;
+}
+.numbers{
+    border: 1px solid black;
+    margin: 25px;
+    border-radius: 20px 20px 20px 20px;
+    padding: 25px;
+    background-color: #10a1ef5e;
+   }
