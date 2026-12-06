@@ -76,3 +76,26 @@ caption{
     font-size: larger;
     font-style: oblique;
 }
+
+#formular_button{
+    margin: 20px;
+    border: 1px black solid;/* muss man noch gucken wie das mittig wird alles */
+    display: flex;
+    justify-content: center;
+    align-items:center ;
+    width: 500px;
+   
+
+}
+#formular_button a{
+    text-decoration: none;
+    color: black;
+    border: black solid 1px;
+    border-radius: 20px 20px 20px 20px;
+}
+#formular_button a>:hover{
+    background-color: #d38084;
+}
+#formular_button a>:focus-within{                       /*hier ist ein komische border um die einträge */
+    background-color: #80b6d3;
+}
