@@ -24,7 +24,7 @@ nav li{
     border: 1px solid black;
     padding: 10px;
     border-radius: 20px 20px 20px 20px;
-    width: 10%;
+    width: 10% ;
 }
 
 nav ul>:hover{
@@ -54,3 +54,25 @@ nav ul>:focus-within{                       /*hier ist ein komische border um di
     padding: 25px;
     background-color: #10a1ef5e;
    }
+
+#last_giveout{
+    margin: 10%;
+    display: flex;
+    justify-content: center;
+}
+table{
+    border-spacing: 5px;
+    width: 65%;
+    padding: 10px;
+    
+}
+th , td{
+   
+    border: 1px solid black;
+    padding: 5px;
+    margin: 50px;
+}
+caption{
+    font-size: larger;
+    font-style: oblique;
+}
